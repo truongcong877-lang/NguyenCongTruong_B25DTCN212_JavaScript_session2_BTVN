@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let bookName = prompt("Nhập tên sách");
+        let cardStastus = prompt("Trạng thái (có sẵn / đã mượn)");
+        let publish = Number(prompt("Năm xuất bản"));
+        let year = new Date().getFullYear();
+        console.log("Tên sách: ", bookName);
+        console.log("Trạng thái: ", cardStastus);
+        console.log("Năm xuất bản: ", publish);
+        let bookDate = year - publish;
+        cardStastus = cardStastus.toLowerCase();
+        if (cardStastus === "có sẵn" && bookDate <= 5 ) {
+            console.log( "Sách này mới và có sẵn để mượn");
+        }else if (cardStastus === "có sẵn" && bookDate > 5 ){
+            console.log("Sách này có sẵn nhưng đã lâu năm");
+        }else if (cardStastus === "đã mượn" && bookDate <= 10) {
+            console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau");
+        }else{
+            console.log("Sách này đã mượn và khá cũ");
+        }
+    </script>
+</body>
+</html>

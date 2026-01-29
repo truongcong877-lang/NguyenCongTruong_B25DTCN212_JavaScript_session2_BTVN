@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let bookName = prompt("Nhập tên sách");
+        let category = prompt("Thể loại sách (Khoa học, lịch sử, Văn học, truyện)");
+        let cardStastus = prompt("Trạng thái (Có sẵn / Cho mượn)");
+        category = category.toLowerCase();
+        cardStastus = cardStastus.toLowerCase();
+        console.log("Tên sách: ", bookName);
+        console.log("Thể loại: ", category);
+        console.log("Trạng thái: ", cardStastus);
+        if (category === "khoa học" || category === "lịch sử") {
+            if (cardStastus === "có sẵn") {
+                console.log("Sách này có trong thư viện");
+            }else{
+                console.log("Sách này đã được mượn");
+            }
+        }
+        else if (category === "văn học" || category === "truyện") {
+            console.log("Sách này có thể đọc giải trí");
+        }else{
+            console.log("Loại sách không hợp lệ");
+            
+        }
+    </script>
+</body>
+</html>
